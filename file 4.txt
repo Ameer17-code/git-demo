@@ -1,3 +1,4 @@
 file 4 content
 changing expected
 new lin
+new changes in 4
