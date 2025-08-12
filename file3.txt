@@ -1,3 +1,0 @@
-hi im file 3
-some more changing
-new changing after stores in staged area
